@@ -1,0 +1,36 @@
+test_catch_all_and_new_from_zero (test_scripts.AttributionTests.test_catch_all_and_new_from_zero) ... ok
+test_complete_with_aggregate (test_scripts.AttributionTests.test_complete_with_aggregate) ... ok
+test_end_date_is_inclusive_of_day (test_scripts.AttributionTests.test_end_date_is_inclusive_of_day) ... ok
+test_mix_only_change (test_scripts.AttributionTests.test_mix_only_change) ... ok
+test_mix_rate_reconciles_with_new_and_vanished (test_scripts.AttributionTests.test_mix_rate_reconciles_with_new_and_vanished) ... ok
+test_no_aggregate_is_unknown_and_limit_flagged (test_scripts.AttributionTests.test_no_aggregate_is_unknown_and_limit_flagged) ... ok
+test_not_isolated_never_says_system_wide_cause (test_scripts.AttributionTests.test_not_isolated_never_says_system_wide_cause) ... ok
+test_offsetting_detected (test_scripts.AttributionTests.test_offsetting_detected) ... ok
+test_short_series_kept_and_flagged (test_scripts.AttributionTests.test_short_series_kept_and_flagged) ... ok
+test_trailing_window_flagged_unaligned (test_scripts.AttributionTests.test_trailing_window_flagged_unaligned) ... ok
+test_truncated_breakdown_adds_remainder_and_warns (test_scripts.AttributionTests.test_truncated_breakdown_adds_remainder_and_warns) ... ok
+test_cli_rejects_funnel (test_scripts.CompareTests.test_cli_rejects_funnel) ... ok
+test_constant_rate_series_no_variance_history (test_scripts.CompareTests.test_constant_rate_series_no_variance_history) ... ok
+test_insufficient_history (test_scripts.CompareTests.test_insufficient_history) ... ok
+test_irregular_gaps_reported_not_zero (test_scripts.CompareTests.test_irregular_gaps_reported_not_zero) ... ok
+test_mad_zero_falls_back (test_scripts.CompareTests.test_mad_zero_falls_back) ... ok
+test_onset_anchoring_excludes_anomaly_from_baseline (test_scripts.CompareTests.test_onset_anchoring_excludes_anomaly_from_baseline) ... ok
+test_partial_last_bucket_excluded_by_time (test_scripts.CompareTests.test_partial_last_bucket_excluded_by_time) ... ok
+test_recent_applies_to_day_interval (test_scripts.CompareTests.test_recent_applies_to_day_interval) ... ok
+test_two_cycles_use_band_method (test_scripts.CompareTests.test_two_cycles_use_band_method) ... ok
+test_within_normal (test_scripts.CompareTests.test_within_normal) ... ok
+test_zero_baseline_no_percentage (test_scripts.CompareTests.test_zero_baseline_no_percentage) ... ok
+test_ambiguous_dates_rejected (test_scripts.LoaderTests.test_ambiguous_dates_rejected) ... ok
+test_csv_wide_and_long (test_scripts.LoaderTests.test_csv_wide_and_long) ... ok
+test_invalid_values_counted_not_crashing (test_scripts.LoaderTests.test_invalid_values_counted_not_crashing) ... ok
+test_posthog_shape_and_text_wrapper (test_scripts.LoaderTests.test_posthog_shape_and_text_wrapper) ... ok
+test_rejects_box_plot_shape (test_scripts.LoaderTests.test_rejects_box_plot_shape) ... ok
+test_rejects_funnel_shape_with_clear_message (test_scripts.LoaderTests.test_rejects_funnel_shape_with_clear_message) ... ok
+test_rejects_results_without_days_data (test_scripts.LoaderTests.test_rejects_results_without_days_data) ... ok
+test_to_float (test_scripts.LoaderTests.test_to_float) ... ok
+test_tz_offsets_converted_and_flagged (test_scripts.LoaderTests.test_tz_offsets_converted_and_flagged) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 0.006s
+
+OK
