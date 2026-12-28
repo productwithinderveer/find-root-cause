@@ -1,8 +1,6 @@
 # /find-root-cause
 
-**Move faster from metric anomalies to informed decisions.**
-
-An evidence-first, context-aware root cause analysis (RCA) skill for product teams and analysts.
+**An evidence-first, context-aware root cause analysis (RCA) skill for product teams and analysts.**
 
 `v0.6.2` · Built by Inderveer Singh (Veer)
 
